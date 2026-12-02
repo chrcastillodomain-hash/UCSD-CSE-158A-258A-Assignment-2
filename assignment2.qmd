@@ -2628,4 +2628,3 @@ If we had access to more compute power we would have loved to also perform an an
 ## 5.2 Future Work
 
 Like some odf the models we have built in class there are a couple specific features that create the largest indicators for helping predict whether a user would recommend a specific item (in this case a game).  Its sensable, that the more a player plays a game, the more likely they would write a more accurate review.  Their review would also be more likely to be positive since if a game was rubbish, you wouldst have sunken nearly as much time into it One thing we would explore in the future is how the popularity of a game affects the likelihood of a positive (recommended) review. While it may seem intuitive that more popular games would be positive otherwise they wouldnt be popular, there are many overheaped games out in the wild and it would be interesting to see how this relationship holds up in practice.
-
